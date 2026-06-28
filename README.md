@@ -1,16 +1,18 @@
-## Hi there 👋
+### 👋 Hi, I'm Anton Ping
 
-<!--
-**antonping/antonping** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🕊 (Better known as "老大鸽" in Chinese tech communities)
 
-Here are some ideas to get you started:
+- 🎓 Student at **Moscow State University**, Faculty of Computational Mathematics and Cybernetics
+- 💻 Interested in **programming language theory**, **functional programming**, and **formal verification**
+- 🔭 Currently building **[Prune](https://github.com/antonping/prune-lang)** — a constraint logic programming language
+- 🧙‍♂️ Founder of **Postmodern-Magic-Group (后现代魔法小组)** — a community for Chinese PL enthusiasts
+  - 💬 [Join our QQ group](https://qm.qq.com/q/XKymHLVaW4)
+  - 💬 [Join our Telegram group](https://t.me/+pbFYxrogLkc0ZTdi)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📊 GitHub Stats
+
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=antonping&show_icons=true&theme=radical)
+
+### 📄 My Resume
+
+[View my resume](https://github.com/antonping/resume)
